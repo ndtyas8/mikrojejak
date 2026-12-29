@@ -1,0 +1,624 @@
+fileFormatVersion: 2
+guid: 04c145aaee6f55745a4cdb85bc8ad19b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6509901417462665473
+    second: a2_dirtytrash_0
+  - first:
+      213: -8145197264353073370
+    second: a2_dirtytrash_1
+  - first:
+      213: 1101600867385043085
+    second: a2_dirtytrash_2
+  - first:
+      213: -6782349304705523526
+    second: a2_dirtytrash_3
+  - first:
+      213: 953196384574024006
+    second: a2_dirtytrash_4
+  - first:
+      213: -1349321890772074133
+    second: a2_dirtytrash_5
+  - first:
+      213: -1599787465317507370
+    second: a2_dirtytrash_6
+  - first:
+      213: 5177123723334310694
+    second: a2_dirtytrash_7
+  - first:
+      213: -8883030210924857933
+    second: a2_dirtytrash_8
+  - first:
+      213: -2885815007174369305
+    second: a2_dirtytrash_9
+  - first:
+      213: -8849652961212779441
+    second: a2_dirtytrash_10
+  - first:
+      213: -142430381014897115
+    second: a2_dirtytrash_11
+  - first:
+      213: 3630500415289489426
+    second: a2_dirtytrash_12
+  - first:
+      213: -1380515410985597499
+    second: a2_dirtytrash_13
+  - first:
+      213: 2429245442779404342
+    second: a2_dirtytrash_14
+  - first:
+      213: -527234311112954930
+    second: a2_dirtytrash_15
+  - first:
+      213: -970454084180873879
+    second: a2_dirtytrash_16
+  - first:
+      213: -6274726448420439694
+    second: a2_dirtytrash_17
+  - first:
+      213: -7019961382450681161
+    second: a2_dirtytrash_18
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: a2_dirtytrash_0
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 900
+        width: 67
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1019ca629d0d75a50800000000000000
+      internalID: 6509901417462665473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: a2_dirtytrash_1
+      rect:
+        serializedVersion: 2
+        x: 753
+        y: 937
+        width: 31
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62760c04e3276fe80800000000000000
+      internalID: -8145197264353073370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: a2_dirtytrash_2
+      rect:
+        serializedVersion: 2
+        x: 927
+        y: 861
+        width: 75
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d886fb0072ca94f00800000000000000
+      internalID: 1101600867385043085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: a2_dirtytrash_3
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 146
+        width: 628
+        height: 774
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab0e866ed3140e1a0800000000000000
+      internalID: -6782349304705523526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: a2_dirtytrash_4
+      rect:
+        serializedVersion: 2
+        x: 914
+        y: 816
+        width: 37
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 649a8bfbf0f6a3d00800000000000000
+      internalID: 953196384574024006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: a2_dirtytrash_5
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 351
+        width: 52
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b614fdca3ee364de0800000000000000
+      internalID: -1349321890772074133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: a2_dirtytrash_6
+      rect:
+        serializedVersion: 2
+        x: 854
+        y: 429
+        width: 67
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6de90adb6c96cc9e0800000000000000
+      internalID: -1599787465317507370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: a2_dirtytrash_7
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 320
+        width: 32
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62bd697c896d8d740800000000000000
+      internalID: 5177123723334310694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: a2_dirtytrash_8
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 173
+        width: 165
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b5b2c4661329b480800000000000000
+      internalID: -8883030210924857933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: a2_dirtytrash_9
+      rect:
+        serializedVersion: 2
+        x: 881
+        y: 255
+        width: 47
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ef51e96a8683f7d0800000000000000
+      internalID: -2885815007174369305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: a2_dirtytrash_10
+      rect:
+        serializedVersion: 2
+        x: 173
+        y: 132
+        width: 29
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f44bd6de487bf2580800000000000000
+      internalID: -8849652961212779441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: a2_dirtytrash_11
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 135
+        width: 43
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52e2266b25cf50ef0800000000000000
+      internalID: -142430381014897115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: a2_dirtytrash_12
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 111
+        width: 90
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 218fc3a74e0226230800000000000000
+      internalID: 3630500415289489426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: a2_dirtytrash_13
+      rect:
+        serializedVersion: 2
+        x: 823
+        y: 160
+        width: 132
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c540494c8c67dce0800000000000000
+      internalID: -1380515410985597499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: a2_dirtytrash_14
+      rect:
+        serializedVersion: 2
+        x: 371
+        y: 55
+        width: 178
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6385a190cd966b120800000000000000
+      internalID: 2429245442779404342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: a2_dirtytrash_15
+      rect:
+        serializedVersion: 2
+        x: 597
+        y: 86
+        width: 79
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecbe6bcff23eea8f0800000000000000
+      internalID: -527234311112954930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: a2_dirtytrash_16
+      rect:
+        serializedVersion: 2
+        x: 724
+        y: 108
+        width: 65
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96d6291f6214882f0800000000000000
+      internalID: -970454084180873879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: a2_dirtytrash_17
+      rect:
+        serializedVersion: 2
+        x: 797
+        y: 59
+        width: 169
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 279b6234a81bbe8a0800000000000000
+      internalID: -6274726448420439694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: a2_dirtytrash_18
+      rect:
+        serializedVersion: 2
+        x: 562
+        y: 60
+        width: 62
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ba2116e056149e90800000000000000
+      internalID: -7019961382450681161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      a2_dirtytrash_0: 6509901417462665473
+      a2_dirtytrash_1: -8145197264353073370
+      a2_dirtytrash_10: -8849652961212779441
+      a2_dirtytrash_11: -142430381014897115
+      a2_dirtytrash_12: 3630500415289489426
+      a2_dirtytrash_13: -1380515410985597499
+      a2_dirtytrash_14: 2429245442779404342
+      a2_dirtytrash_15: -527234311112954930
+      a2_dirtytrash_16: -970454084180873879
+      a2_dirtytrash_17: -6274726448420439694
+      a2_dirtytrash_18: -7019961382450681161
+      a2_dirtytrash_2: 1101600867385043085
+      a2_dirtytrash_3: -6782349304705523526
+      a2_dirtytrash_4: 953196384574024006
+      a2_dirtytrash_5: -1349321890772074133
+      a2_dirtytrash_6: -1599787465317507370
+      a2_dirtytrash_7: 5177123723334310694
+      a2_dirtytrash_8: -8883030210924857933
+      a2_dirtytrash_9: -2885815007174369305
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
