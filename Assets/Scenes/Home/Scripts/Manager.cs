@@ -1,3 +1,4 @@
+using System.Runtime.InteropServices;
 using Cysharp.Threading.Tasks;
 using PrimeTween;
 using TMPro;
@@ -96,14 +97,23 @@ namespace GameCore.Scene.Home
             Achivement.ResetAllData();
         }
 
+#if UNITY_WEBGL && !UNITY_EDITOR
+        [DllImport("__Internal")]
+        static extern void MikroJejak_ReloadPage();
+#endif
+
         public void Quit()
         {
             Achivement.ResetAllData();
+#if UNITY_WEBGL && !UNITY_EDITOR
+            MikroJejak_ReloadPage();
+#elif UNITY_EDITOR
             Application.Quit();
-            #if UNITY_EDITOR
             UnityEditor.EditorApplication.ExitPlaymode();
             isSecondTimeEnter = false;
-            #endif
+#else
+            Application.Quit();
+#endif
         }
     }
 }
